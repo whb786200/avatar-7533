@@ -1,0 +1,36 @@
+{
+  "api_key": "sk-cp-PXQmb1JKnHZMvKf7oTSlPUoHfohYbAxifFFzQsvyGVpVIZ9hyvg75cQjdGWNxkJavsfbN0Wzky-KOrIN_tdtjEUIPCgJadGl_KZiM1zIBuqQsT7_Gx7JWLY",
+  "base_url": "https://api.minimaxi.com/v1",
+  "model": "MiniMax-M2.7-highspeed",
+  "temperature": 0.6,
+  "max_tokens": 8192,
+  "project": {
+    "name": "7533竹子股票助手",
+    "version": "1.0.0",
+    "port": 8005,
+    "description": "基于竹子模板理论的股票分析系统 - 融合时空、地缘政治与岱岱思想"
+  },
+  "bamboo_model": {
+    "time_scales": ["daily", "weekly", "monthly"],
+    "node_distance_base": 20,
+    "growth_rate_base": 0.05,
+    "risk_control": {
+      "max_position_per_stock": 0.1,
+      "max_drawdown": 0.2,
+      "stop_loss_ratio": 0.08
+    }
+  },
+  "im": {
+    "telegram": {
+      "enabled": false,
+      "token": ""
+    },
+    "lark": {
+      "enabled": false,
+      "app_id": "",
+      "app_secret": "",
+      "encrypt_key": "",
+      "verification_token": ""
+    }
+  }
+}

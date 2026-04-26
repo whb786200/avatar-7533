@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Robots\7533\server.py", line 33, in <module>
+    app.mount("/static", StaticFiles(directory="static"), name="static")
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\starlette\staticfiles.py", line 56, in __init__
+    raise RuntimeError(f"Directory '{directory}' does not exist")
+RuntimeError: Directory 'static' does not exist
